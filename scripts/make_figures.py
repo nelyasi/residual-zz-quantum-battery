@@ -229,7 +229,7 @@ def fig4():
     (g["Ci"],) = axb.plot(N, col("conditional_work_model"), color=RED, lw=dlw, ls=DASHED, zorder=3)
     axb.set(xlim=(0.25, 20.75), ylim=(-0.055, 0.252))
     ticks(axb, [1, 4, 8, 12, 16, 20], [-0.05, 0, 0.05, 0.10, 0.15, 0.20, 0.25])
-    labels(axb, "(b)", r"$N$", r"$W/\hbar\omega$", ypad=4.7)
+    labels(axb, "(b)", r"$N$", r"$W/\hbar\omega$", ypad=1.0)
     order = ["Ue", "Ce", "Ui", "Ci"]
     text = {
         "Ue": r"$W_{\rm U}^{\rm exp}$",
