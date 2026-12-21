@@ -192,7 +192,7 @@ def fig4():
     )
     axa.set(xlim=(0.25, 20.75), ylim=(0, 0.50))
     ticks(axa, [1, 4, 8, 12, 16, 20], [0, 0.1, 0.2, 0.3, 0.4, 0.5])
-    labels(axa, "(a) Before and after extraction", r"Number of cycles $N$", r"Battery energy / $\hbar\omega$", ypad=7.1)
+    labels(axa, "(a)", r"$N$", r"$E/\hbar\omega$", ypad=7.1)
     # pgfplots fills the legend row by row; matplotlib column by column
     order = ["pre", "U", "C", "cal", "Cpas"]
     text = {
@@ -229,7 +229,7 @@ def fig4():
     (g["Ci"],) = axb.plot(N, col("conditional_work_model"), color=RED, lw=dlw, ls=DASHED, zorder=3)
     axb.set(xlim=(0.25, 20.75), ylim=(-0.055, 0.252))
     ticks(axb, [1, 4, 8, 12, 16, 20], [-0.05, 0, 0.05, 0.10, 0.15, 0.20, 0.25])
-    labels(axb, "(b) Work extraction", r"Number of cycles $N$", r"Work / $\hbar\omega$", ypad=4.7)
+    labels(axb, "(b)", r"$N$", r"$W/\hbar\omega$", ypad=4.7)
     order = ["Ue", "Ce", "Ui", "Ci"]
     text = {
         "Ue": r"$W_{\rm U}^{\rm exp}$",
