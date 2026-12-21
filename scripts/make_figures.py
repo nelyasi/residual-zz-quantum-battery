@@ -302,7 +302,7 @@ def fig5():
     hx = Line2D([], [], color=CHECK_RED, marker="s", ms=4.2, ls="none")
     axa.set(xlim=(-0.04, 1.04), ylim=(-0.04, 1.04))
     ticks(axa, [0, 0.25, 0.5, 0.75, 1], [0, 0.25, 0.5, 0.75, 1])
-    labels(axa, "(a) Population by outcome", "Reference excitation", "Feedback excitation", ypad=4.7)
+    labels(axa, "(a)", r"$p_M^{\rm ref}$", r"$p_M^{\rm fb}$", ypad=4.7)
     legend_at(
         c,
         axa,
@@ -341,9 +341,9 @@ def fig5():
     ticks(axb, [0, 100, 200, 300], [0, 0.1, 0.2, 0.3, 0.4])
     labels(
         axb,
-        "(b) Bound from amplitude damping",
-        r"Maximum extra wait $\delta$ ($\mu$s)",
-        r"Energy decrease / $\hbar\omega$",
+        "(b)",
+        r"$\delta$ ($\mu$s)",
+        r"$\Delta E/\hbar\omega$",
         ypad=7.1,
     )
     legend_at(
@@ -408,9 +408,9 @@ def fig6():
     ticks(axa, [0, 10, 20, 30, 40], [-4, -3, -2, -1, 0])
     labels(
         axa,
-        "(a) Conditional phase shift",
-        r"Nominal sensing time $\tau$ ($\mu$s)",
-        "Differential phase (rad)",
+        "(a)",
+        r"$\tau$ ($\mu$s)",
+        r"$\arg(z_{j,1}z_{j,0}^{*})$ (rad)",
         ypad=7.1,
     )
     legend_at(
@@ -440,7 +440,7 @@ def fig6():
     )
     axb.set(xlim=(-2, 46), ylim=(-0.035, 1.09))
     ticks(axb, [0, 10, 20, 30, 40], [0, 0.2, 0.4, 0.6, 0.8, 1])
-    labels(axb, "(b) Ramsey visibility", r"Nominal sensing time $\tau$ ($\mu$s)", "Smaller Ramsey amplitude", ypad=7.1)
+    labels(axb, "(b)", r"$\tau$ ($\mu$s)", r"$\min_b |z_{j,b}|$", ypad=7.1)
     c.save("fig6_ramsey_check.pdf")
 
 
@@ -470,8 +470,8 @@ def fig7():
     ticks(axa, [1, 4, 8, 12, 16, 20], [0.2, 0.4, 0.6, 0.8])
     axb.set_ylim(0.03, 0.26)
     ticks(axb, [1, 4, 8, 12, 16, 20], [0.1, 0.2])
-    labels(axa, r"(a) Records selecting $X$", r"Number of cycles $N$", "Final excited-state population", ypad=7.1)
-    labels(axb, r"(b) Records selecting $\id$", r"Number of cycles $N$")
+    labels(axa, "(a)", r"$N$", r"$p_N$", ypad=7.1)
+    labels(axb, "(b)", r"$N$")
     legend_at(
         c,
         axa,
