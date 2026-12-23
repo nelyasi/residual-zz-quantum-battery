@@ -20,6 +20,16 @@ regenerates the reported results and figures.
   <img src="assets/fig4-energy-work.png" width="760" alt="Energy and work for fixed and conditional extraction">
 </p>
 
+### Animated explainer
+
+<p align="center">
+  <a href="https://youtu.be/J4VQz46cTQQ">
+    <img src="assets/video-thumbnail.jpg" width="640" alt="Watch the animated explainer on YouTube">
+  </a>
+  <br>
+  <sub>A 2-minute animation of the protocol: charging, ZZ sensing by the spectators, and the demon's feedback decision. <a href="https://youtu.be/J4VQz46cTQQ">Watch on YouTube</a>.</sub>
+</p>
+
 ## Contents
 
 | Manuscript | Data | Produced by |
